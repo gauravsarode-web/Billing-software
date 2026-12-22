@@ -1,1 +1,120 @@
-    
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Billing Software</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+        }
+
+        header {
+            background-color: #172554;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container {
+            width: 85%;
+            margin: 30px auto;
+        }
+
+        .dashboard {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            flex: 1;
+            min-width: 180px;
+            box-shadow: 0 2px 8px #00000015;
+        }
+
+        .card h3 {
+            color: #555;
+        }
+
+        .card p {
+            color: #172554;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        button {
+            background-color: #2563eb;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #1d4ed8;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            color: #777;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Billing Software</h1>
+        <p>Welcome to Your Business Dashboard</p>
+    </header>
+
+    <div class="container">
+
+        <h2>Dashboard</h2>
+
+        <div class="dashboard">
+
+            <div class="card">
+                <h3>Total Sales</h3>
+                <p>₹25,000</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Customers</h3>
+                <p>150</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Products</h3>
+                <p>85</p>
+            </div>
+
+        </div>
+
+        <br>
+
+        <h2>Create New Bill</h2>
+
+        <button onclick="alert('New Bill Created!')">
+            Create Bill
+        </button>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Billing Software | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
+```
